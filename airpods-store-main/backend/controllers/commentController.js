@@ -1,6 +1,6 @@
 import { pool } from "../utils/pool.js";
 
-
+//comment usecase not applied
 export async function getCommentById(req,res) {
     const {id} = req.params;
 
